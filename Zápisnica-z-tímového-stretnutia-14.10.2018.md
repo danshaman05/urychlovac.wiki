@@ -1,5 +1,5 @@
-dátum: 14.10.2018
+**dátum**: 14.10.2018
 
-zoznam prítomných: Daniel Grohoľ, Zuzana Halgašová, Michal Kováč, Michal Pázmány
+**zoznam prítomných**: Daniel Grohoľ, Zuzana Halgašová, Michal Kováč, Michal Pázmány
 
-plánovaná agenda stretnutia:
+**plánovaná agenda stretnutia:**
